@@ -41,7 +41,7 @@ Currently looking for an **internship (from March 2027)** and my first role as a
 
 ### 🚀 Featured Projects
 
-#### 🔮 Minecraft Mods &nbsp; [![Modrinth](https://img.shields.io/badge/Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white)](https://modrinth.com/user/TU_USUARIO_MODRINTH) [![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/TU_USUARIO_CURSEFORGE/projects)
+#### 🔮 Minecraft Mods &nbsp; [![Modrinth](https://img.shields.io/badge/Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white)](https://modrinth.com/user/CursedBee21) [![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/CursedBee21/projects)
 
 All my mods are written in **Java** with **Forge 1.20.1**, documented with Javadoc and versioned with Conventional Commits and semantic versioning.
 
